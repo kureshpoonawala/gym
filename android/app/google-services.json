@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "618861912422",
+    "project_id": "gymapp-a5e9c",
+    "storage_bucket": "gymapp-a5e9c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:618861912422:android:1ea54d42b7dab7690828a7",
+        "android_client_info": {
+          "package_name": "com.example.practice"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "618861912422-fjimpgfbq5au3slm7foigi3bfjlotcmu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.practice",
+            "certificate_hash": "6baa5b98a5589c5f718149ef9c996e84e6076b63"
+          }
+        },
+        {
+          "client_id": "618861912422-h12vgk6u4v5qh42ufp65bu37jg7aae6h.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHSi9S02ZCRFB7azenFhio8SURr3Ukis0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "618861912422-h12vgk6u4v5qh42ufp65bu37jg7aae6h.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "618861912422-ujkeqh5ijtnn4f0jp090f2tsh5jhopv1.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.practice"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
